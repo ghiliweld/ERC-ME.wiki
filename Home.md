@@ -16,8 +16,8 @@ Checkout our progress [here](https://github.com/ghiliweld/ERC-ME/blob/master/pro
 ## Getting started
 To get started please check out these pages:
 
-1.[The Vision]()
-2.[Use Cases]()
-3.[Progress](https://github.com/ghiliweld/ERC-ME/blob/master/progress.md)
-4.[The `Profile`]()
-5.[The Functions]()
+- [The Vision](https://github.com/ghiliweld/ERC-ME/wiki/Vision)
+- [Use Cases](Page not created yet)
+- [Progress](https://github.com/ghiliweld/ERC-ME/blob/master/progress.md)
+- [The `Profile`](https://github.com/ghiliweld/ERC-ME/wiki/Profile)
+- [The Functions](Page not created yet)
